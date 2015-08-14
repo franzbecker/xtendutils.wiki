@@ -1,4 +1,4 @@
-Initial release process:
+# Initial release process:
 
 * Merge `develop` into `master`
 * Switch to `master`
@@ -8,5 +8,6 @@ Initial release process:
 * Switch to `develop`
 * `./gradlew createScmAdapter updateVersion`
 
-TODO: configure Travis to perform bintrayUpload
-TODO: automate branch switch and merging
+# TODO
+* configure Travis to perform bintrayUpload
+* automate branch switch and merging
